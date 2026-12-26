@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="45" height="45" alt="waving hand"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=2800&pause=800&color=6E44FF&center=true&vCenter=true&width=650&height=70&lines=Hi%2C+I+am+Jai+Singh+Negi" alt="Hi, I am Jai Singh Negi"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=2800&pause=800&color=6E44FF&center=true&vCenter=true&width=650&height=70&repeat=false&lines=lines=Hi%2C+I+am+Jai+Singh+Negi" alt="Hi, I am Jai Singh Negi"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=800&color=00D4FF&center=true&vCenter=true&width=700&lines=ML+Engineering+%C2%B7+LLMs+%C2%B7+Computer+Vision;Rebuilding+papers+on+one+8+GB+laptop+GPU;CSE+Student+at+SRMIST+%C2%B7+Chennai%2C+India" alt="ML engineering, LLMs and computer vision. CSE student at SRMIST, Chennai."/>
 
